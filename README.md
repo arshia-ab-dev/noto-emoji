@@ -123,5 +123,5 @@ To inspect rendering, test ligature substitution across countries, and preview l
 ## 📄 License & Attribution
 
 - **Base Font:** Copyright © 2022 The Noto Project Authors ([googlefonts/noto-emoji](https://github.com/googlefonts/noto-emoji)).
-- **Modifications & Subsetting:** Copyright © 2026 Arshia-Ab10.
+- **Modifications & Subsetting:** Copyright © 2026 Arshia Ab | Dev.
 - **License:** Distributed under the **[SIL Open Font License, Version 1.1](LICENSE)** (OFL-1.1).
