@@ -78,7 +78,7 @@ body {
 
 | Subset File | Category | Content Summary |
 | :--- | :--- | :--- |
-| **`noto-emoji-flags.woff2`** | **National Flags** | All country flags, including restored Lion & Sun Iran flag <img src="https://raw.githubusercontent.com/Arshia-Ab10/noto-emoji/refs/heads/main/src/flags/IR.svg" alt="Iran Flag" height="18" valign="middle"> |
+| **`noto-emoji-flags.woff2`** | **National Flags** | All country flags, including restored Lion & Sun Iran flag <img src="https://raw.githubusercontent.com/Arshia-Ab10/noto-emoji/main/third_party/region-flags/waved-svg/emoji_u1f1ee_1f1f7.svg" alt="Iran Flag" height="18" valign="middle"> |
 | **`noto-emoji-flags-special.woff2`** | **Special Flags** | Rainbow, pirate, transgender, and regional subdivision flags |
 | **`noto-emoji-symbols.woff2`** | **Symbols & Signs** | Arrows, colored hearts, geometric figures, zodiac, math & status icons |
 | **`noto-emoji-objects.woff2`** | **Objects & Tools** | Tech, tools, books, office equipment, clothing, household items |
@@ -96,18 +96,20 @@ body {
 ```text
 noto-emoji/
 ├── fonts/
-│   └── NotoColorEmoji-Regular.ttf    # Standalone desktop font (COLRv1)
+│   └── NotoColorEmoji-Regular.ttf      # Standalone desktop font (COLRv1)
 ├── dist/
-│   ├── font.css                      # Unified CDN stylesheet with unicode-range
-│   ├── noto-emoji-flags.woff2        # National flags chunk
-│   └── ...                           # 9 additional modular WOFF2 chunks
+│   ├── font.css                        # Unified CDN stylesheet with unicode-range
+│   ├── noto-emoji-flags.woff2          # National flags chunk
+│   └── ...                             # 9 additional modular WOFF2 chunks
 ├── src/
-│   └── flags/
-│       └── IR.svg                    # Waved Lion & Sun flag vector
+│   └── third_party/region-flags/
+│       └── waved-svg/
+│           ├── emoji_u1f1ee_1f1f7.svg  # Waved Lion & Sun flag vector
+│           └── ...
 ├── demo/
-│   └── demo.html                     # Multi-country interactive demo
+│   └── demo.html                       # Multi-country interactive demo
 ├── README.md
-└── LICENSE                           # SIL Open Font License 1.1
+└── LICENSE                             # SIL Open Font License 1.1
 ```
 
 ---
